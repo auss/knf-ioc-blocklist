@@ -1,0 +1,7 @@
+# Networks never put on the blocklist. Cloudflare and GitHub ranges are added at build time.
+1.1.1.1
+1.0.0.1
+8.8.8.8
+8.8.4.4
+9.9.9.9
+149.112.112.112

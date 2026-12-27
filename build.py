@@ -22,7 +22,7 @@ for line in open(allow_file):
             pass
 nets = [n for n in nets if n.version == 4]
 
-files = sorted(glob.glob(os.path.join(src, "ai-offensive-panels", "iocs_*")))
+files = sorted(glob.glob(os.path.join(src, "ai-offensive-panels", "*_IOC")))
 if not files:
     sys.exit("no IoC files found")
 ips = set()
